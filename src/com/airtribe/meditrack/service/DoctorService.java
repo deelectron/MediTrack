@@ -23,10 +23,12 @@ public class DoctorService {
         return doctor;
     }
 
+    /** Returns the doctor. */
     public Doctor getDoctor(int id) throws InvalidDataException {
         return store.get(id).orElseThrow(() -> new InvalidDataException("Doctor not found: " + id));
     }
 
+    /** Returns all doctors. */
     public List<Doctor> getAllDoctors() {
         return store.getAll();
     }
@@ -69,6 +71,7 @@ public class DoctorService {
         d.setConsultationFee(fee);
     }
 
+    /** Sets the availability. */
     public void setAvailability(int id, boolean available) throws InvalidDataException {
         getDoctor(id).setAvailable(available);
     }
@@ -89,6 +92,7 @@ public class DoctorService {
         return store.find(d -> d.matches(keyword));
     }
 
+    /** Returns the available doctors. */
     public List<Doctor> getAvailableDoctors() {
         return store.find(Doctor::isAvailable);
     }

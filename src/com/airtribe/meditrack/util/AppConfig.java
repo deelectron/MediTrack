@@ -29,14 +29,21 @@ public final class AppConfig {
         this.reminderCheckSeconds = reminderCheckSeconds;
     }
 
+    /** Returns the instance. */
     public static AppConfig getInstance() {
         return INSTANCE;
     }
 
+    /** Returns the clinic name. */
     public String getClinicName() { return clinicName; }
+    /** Returns the work day start hour. */
     public int getWorkDayStartHour() { return workDayStartHour; }
+    /** Returns the work day end hour. */
     public int getWorkDayEndHour() { return workDayEndHour; }
+    /** Returns the slot minutes. */
     public int getSlotMinutes() { return slotMinutes; }
+    /** Returns the reminder window hours. */
     public int getReminderWindowHours() { return reminderWindowHours; }
+    /** Returns the reminder check seconds. */
     public int getReminderCheckSeconds() { return reminderCheckSeconds; }
 }

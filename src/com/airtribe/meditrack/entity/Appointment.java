@@ -35,14 +35,17 @@ public class Appointment extends MedicalEntity implements Cloneable {
                 AppointmentStatus.PENDING);
     }
 
+    /** Returns the patient. */
     public Patient getPatient() {
         return patient;
     }
 
+    /** Returns the doctor. */
     public Doctor getDoctor() {
         return doctor;
     }
 
+    /** Returns the date time. */
     public LocalDateTime getDateTime() {
         return dateTime;
     }
@@ -54,6 +57,7 @@ public class Appointment extends MedicalEntity implements Cloneable {
         this.dateTime = Validator.validateFuture(newTime);
     }
 
+    /** Returns the status. */
     public AppointmentStatus getStatus() {
         return status;
     }
@@ -72,6 +76,7 @@ public class Appointment extends MedicalEntity implements Cloneable {
         status = AppointmentStatus.CANCELLED;
     }
 
+    /** Returns the notes. */
     public List<String> getNotes() {
         return Collections.unmodifiableList(notes);
     }

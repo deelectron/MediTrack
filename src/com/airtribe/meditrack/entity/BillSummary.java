@@ -31,13 +31,21 @@ public final class BillSummary {
         this.generatedAt = LocalDateTime.now();
     }
 
+    /** Returns the bill id. */
     public int getBillId() { return billId; }
+    /** Returns the bill type. */
     public String getBillType() { return billType; }
+    /** Returns the patient name. */
     public String getPatientName() { return patientName; }
+    /** Returns the doctor name. */
     public String getDoctorName() { return doctorName; }
+    /** Returns the subtotal. */
     public double getSubtotal() { return subtotal; }
+    /** Returns the tax. */
     public double getTax() { return tax; }
+    /** Returns the total. */
     public double getTotal() { return total; }
+    /** Returns the generated at. */
     public LocalDateTime getGeneratedAt() { return generatedAt; }
 
     @Override

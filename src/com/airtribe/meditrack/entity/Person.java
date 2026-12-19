@@ -22,35 +22,43 @@ public abstract class Person extends MedicalEntity {
     /** Role label ("Doctor", "Patient"); resolved at runtime (dynamic dispatch). */
     public abstract String getRole();
 
+    /** Returns the name. */
     public String getName() {
         return name;
     }
 
     // setters are final so the constructor can safely call them
+    /** Sets the name. */
     public final void setName(String name) throws InvalidDataException {
         this.name = Validator.requireNonBlank(name, "Name");
     }
 
+    /** Returns the age. */
     public int getAge() {
         return age;
     }
 
+    /** Sets the age. */
     public final void setAge(int age) throws InvalidDataException {
         this.age = Validator.validateAge(age);
     }
 
+    /** Returns the phone. */
     public String getPhone() {
         return phone;
     }
 
+    /** Sets the phone. */
     public final void setPhone(String phone) throws InvalidDataException {
         this.phone = Validator.validatePhone(phone);
     }
 
+    /** Returns the email. */
     public String getEmail() {
         return email;
     }
 
+    /** Sets the email. */
     public final void setEmail(String email) throws InvalidDataException {
         this.email = Validator.validateEmail(email);
     }

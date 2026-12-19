@@ -30,26 +30,32 @@ public class Doctor extends Person implements Searchable, Cloneable {
         return "Doctor";
     }
 
+    /** Returns the specialization. */
     public Specialization getSpecialization() {
         return specialization;
     }
 
+    /** Sets the specialization. */
     public void setSpecialization(Specialization specialization) throws InvalidDataException {
         this.specialization = Validator.requireNonNull(specialization, "Specialization");
     }
 
+    /** Returns the consultation fee. */
     public double getConsultationFee() {
         return consultationFee;
     }
 
+    /** Sets the consultation fee. */
     public void setConsultationFee(double consultationFee) throws InvalidDataException {
         this.consultationFee = Validator.validateNonNegative(consultationFee, "Consultation fee");
     }
 
+    /** Returns whether this is available. */
     public boolean isAvailable() {
         return available;
     }
 
+    /** Sets the available. */
     public void setAvailable(boolean available) {
         this.available = available;
     }

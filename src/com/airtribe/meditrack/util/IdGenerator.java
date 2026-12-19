@@ -18,6 +18,7 @@ public final class IdGenerator {
     private IdGenerator() {
     }
 
+    /** Returns the instance. */
     public static IdGenerator getInstance() {
         if (instance == null) {                       // 1st check: no locking once created
             synchronized (IdGenerator.class) {

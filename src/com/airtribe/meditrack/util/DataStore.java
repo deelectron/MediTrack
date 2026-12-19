@@ -42,6 +42,7 @@ public class DataStore<T extends MedicalEntity> implements Iterable<T> {
         return items.remove(id) != null;
     }
 
+    /** Returns the all. */
     public synchronized List<T> getAll() {
         return new ArrayList<>(items.values());
     }

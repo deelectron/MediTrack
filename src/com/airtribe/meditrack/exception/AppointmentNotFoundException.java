@@ -10,6 +10,7 @@ public class AppointmentNotFoundException extends RuntimeException {
         this.appointmentId = appointmentId;
     }
 
+    /** Returns the appointment id. */
     public int getAppointmentId() {
         return appointmentId;
     }
