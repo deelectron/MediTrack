@@ -31,10 +31,12 @@ public class Patient extends Person implements Searchable, Cloneable {
         return "Patient";
     }
 
+    /** Returns the blood group. */
     public String getBloodGroup() {
         return bloodGroup;
     }
 
+    /** Sets the blood group. */
     public void setBloodGroup(String bloodGroup) throws InvalidDataException {
         this.bloodGroup = Validator.requireNonBlank(bloodGroup, "Blood group").toUpperCase();
     }

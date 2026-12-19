@@ -42,6 +42,7 @@ public class BillingService {
         bill.markPaid();
     }
 
+    /** Returns all bills. */
     public List<Bill> getAllBills() {
         return store.getAll();
     }

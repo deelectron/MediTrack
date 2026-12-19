@@ -24,10 +24,12 @@ public class PatientService {
         return patient;
     }
 
+    /** Returns the patient. */
     public Patient getPatient(int id) throws InvalidDataException {
         return store.get(id).orElseThrow(() -> new InvalidDataException("Patient not found: " + id));
     }
 
+    /** Returns all patients. */
     public List<Patient> getAllPatients() {
         return store.getAll();
     }

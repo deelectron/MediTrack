@@ -71,22 +71,27 @@ public class AppointmentService {
     }
 
     // ---------- Read ----------
+    /** Returns the appointment. */
     public Appointment getAppointment(int id) {
         return store.get(id).orElseThrow(() -> new AppointmentNotFoundException(id));
     }
 
+    /** Returns all appointments. */
     public List<Appointment> getAllAppointments() {
         return store.getAll();
     }
 
+    /** Returns the by patient. */
     public List<Appointment> getByPatient(int patientId) {
         return store.find(a -> a.getPatient().getId() == patientId);
     }
 
+    /** Returns the by doctor. */
     public List<Appointment> getByDoctor(int doctorId) {
         return store.find(a -> a.getDoctor().getId() == doctorId);
     }
 
+    /** Returns the by status. */
     public List<Appointment> getByStatus(AppointmentStatus status) {
         return store.find(a -> a.getStatus() == status);
     }

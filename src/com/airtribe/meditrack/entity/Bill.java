@@ -36,10 +36,12 @@ public class Bill extends MedicalEntity implements Payable {
         return baseAmount;
     }
 
+    /** Returns the appointment id. */
     public int getAppointmentId() {
         return appointmentId;
     }
 
+    /** Returns whether this is paid. */
     public boolean isPaid() {
         return paid;
     }

@@ -16,10 +16,12 @@ public abstract class MedicalEntity {
         this.createdAt = LocalDateTime.now();
     }
 
+    /** Returns the id. */
     public int getId() {
         return id;
     }
 
+    /** Returns the created at. */
     public LocalDateTime getCreatedAt() {
         return createdAt;
     }

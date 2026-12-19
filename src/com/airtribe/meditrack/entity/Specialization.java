@@ -16,6 +16,7 @@ public enum Specialization {
         this.displayName = displayName;
     }
 
+    /** Returns the display name. */
     public String getDisplayName() {
         return displayName;
     }
